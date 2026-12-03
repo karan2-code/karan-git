@@ -1,0 +1,121 @@
+Student_ID,Name,Age,Course,Marks,City
+1,Aarav Sharma,18.0,Python,55.0,Mohali
+2,Aman Verma,19.0,BCA,62.0,Chandigarh
+3,Priya Singh,20.0,BBA,69.0,Ludhiana
+4,Rahul Kumar,21.0,Data Science,76.0,Amritsar
+5,Simran Kaur,22.0,Python,83.0,Patiala
+6,Neha Gupta,,BCA,90.0,Mohali
+7,Arjun Patel,24.0,BBA,97.0,Chandigarh
+8,Karan Singh,25.0,Data Science,58.0,Ludhiana
+9,Isha Mehta,18.0,Python,65.0,Amritsar
+10,Rohan Das,19.0,BCA,72.0,Patiala
+11,Ananya Roy,20.0,BBA,79.0,Mohali
+12,Vikram Yadav,21.0,Data Science,86.0,Chandigarh
+13,Meera Joshi,22.0,Python,93.0,Ludhiana
+14,Harpreet Singh,23.0,BCA,100.0,Amritsar
+15,Sahil Khan,24.0,BBA,61.0,Patiala
+16,Aarav Sharma,25.0,Data Science,68.0,Mohali
+17,Aman Verma,18.0,Python,75.0,Chandigarh
+18,Priya Singh,19.0,BCA,,Ludhiana
+19,Rahul Kumar,20.0,BBA,89.0,Amritsar
+20,Simran Kaur,21.0,Data Science,96.0,Patiala
+21,Neha Gupta,22.0,Python,57.0,Mohali
+22,Arjun Patel,23.0,BCA,64.0,Chandigarh
+23,Karan Singh,24.0,BBA,71.0,Ludhiana
+24,Isha Mehta,25.0,Data Science,78.0,Amritsar
+25,Rohan Das,18.0,Python,85.0,Patiala
+26,Ananya Roy,19.0,BCA,92.0,Mohali
+27,Vikram Yadav,20.0,BBA,99.0,Chandigarh
+28,Meera Joshi,21.0,Data Science,60.0,Ludhiana
+29,Harpreet Singh,22.0,Python,67.0,Amritsar
+30,Sahil Khan,23.0,BCA,74.0,
+31,Aarav Sharma,24.0,BBA,81.0,Mohali
+32,Aman Verma,25.0,Data Science,88.0,Chandigarh
+33,Priya Singh,18.0,Python,95.0,Ludhiana
+34,Rahul Kumar,19.0,BCA,56.0,Amritsar
+35,Simran Kaur,20.0,BBA,63.0,Patiala
+36,Neha Gupta,21.0,Data Science,70.0,Mohali
+37,Arjun Patel,22.0,Python,77.0,Chandigarh
+38,Karan Singh,23.0,BCA,84.0,Ludhiana
+39,Isha Mehta,24.0,BBA,91.0,Amritsar
+40,Rohan Das,25.0,Data Science,98.0,Patiala
+41,Ananya Roy,18.0,Python,59.0,Mohali
+42,Vikram Yadav,19.0,BCA,66.0,Chandigarh
+43,Meera Joshi,20.0,BBA,73.0,Ludhiana
+44,Harpreet Singh,21.0,Data Science,80.0,Amritsar
+45,Sahil Khan,22.0,Python,87.0,Patiala
+46,Aarav Sharma,23.0,BCA,94.0,Mohali
+47,Aman Verma,24.0,BBA,55.0,Chandigarh
+48,Priya Singh,25.0,Data Science,62.0,Ludhiana
+49,,18.0,Python,69.0,Amritsar
+50,Simran Kaur,19.0,BCA,76.0,Patiala
+51,Neha Gupta,20.0,BBA,83.0,Mohali
+52,Arjun Patel,21.0,Data Science,90.0,Chandigarh
+53,Karan Singh,22.0,Python,97.0,Ludhiana
+54,Isha Mehta,23.0,BCA,58.0,Amritsar
+55,Rohan Das,24.0,BBA,65.0,Patiala
+56,Ananya Roy,25.0,Data Science,72.0,Mohali
+57,Vikram Yadav,18.0,Python,79.0,Chandigarh
+58,Meera Joshi,19.0,BCA,86.0,Ludhiana
+59,Harpreet Singh,20.0,BBA,93.0,Amritsar
+60,Sahil Khan,21.0,Data Science,100.0,Patiala
+61,Aarav Sharma,22.0,Python,61.0,Mohali
+62,Aman Verma,23.0,BCA,68.0,Chandigarh
+63,Priya Singh,24.0,BBA,75.0,Ludhiana
+64,Rahul Kumar,25.0,Data Science,82.0,Amritsar
+65,Simran Kaur,18.0,Python,89.0,Patiala
+66,Neha Gupta,19.0,BCA,96.0,Mohali
+67,Arjun Patel,20.0,BBA,57.0,Chandigarh
+68,Karan Singh,21.0,Data Science,64.0,Ludhiana
+69,Isha Mehta,22.0,Python,71.0,Amritsar
+70,Rohan Das,23.0,BCA,78.0,Patiala
+71,Ananya Roy,24.0,BBA,85.0,Mohali
+72,Vikram Yadav,25.0,Data Science,92.0,Chandigarh
+73,Meera Joshi,18.0,Python,99.0,Ludhiana
+74,Harpreet Singh,19.0,,60.0,Amritsar
+75,Sahil Khan,20.0,BBA,67.0,Patiala
+76,Aarav Sharma,21.0,Data Science,74.0,Mohali
+77,Aman Verma,22.0,Python,81.0,Chandigarh
+78,Priya Singh,23.0,BCA,88.0,Ludhiana
+79,Rahul Kumar,24.0,BBA,95.0,Amritsar
+80,Simran Kaur,25.0,Data Science,56.0,Patiala
+81,Neha Gupta,18.0,Python,63.0,Mohali
+82,Arjun Patel,19.0,BCA,70.0,Chandigarh
+83,Karan Singh,20.0,BBA,77.0,Ludhiana
+84,Isha Mehta,21.0,Data Science,84.0,Amritsar
+85,Rohan Das,22.0,Python,91.0,Patiala
+86,Ananya Roy,23.0,BCA,98.0,Mohali
+87,Vikram Yadav,24.0,BBA,59.0,Chandigarh
+88,Meera Joshi,25.0,Data Science,66.0,Ludhiana
+89,Harpreet Singh,18.0,Python,73.0,Amritsar
+90,Sahil Khan,19.0,BCA,80.0,Patiala
+91,Aarav Sharma,20.0,BBA,87.0,Mohali
+92,Aman Verma,21.0,Data Science,94.0,Chandigarh
+93,Priya Singh,22.0,Python,55.0,Ludhiana
+94,Rahul Kumar,23.0,BCA,62.0,Amritsar
+95,Simran Kaur,24.0,BBA,69.0,Patiala
+96,Neha Gupta,25.0,Data Science,76.0,Mohali
+97,Arjun Patel,18.0,Python,83.0,Chandigarh
+98,Karan Singh,19.0,BCA,90.0,Ludhiana
+99,Isha Mehta,20.0,BBA,97.0,Amritsar
+100,Rohan Das,21.0,Data Science,58.0,Patiala
+101,Ananya Roy,22.0,Python,65.0,Mohali
+102,Vikram Yadav,23.0,BCA,,Chandigarh
+103,Meera Joshi,24.0,BBA,79.0,Ludhiana
+104,Harpreet Singh,25.0,Data Science,86.0,Amritsar
+105,Sahil Khan,18.0,Python,93.0,Patiala
+106,Aarav Sharma,19.0,BCA,100.0,Mohali
+107,Aman Verma,20.0,BBA,61.0,Chandigarh
+108,Priya Singh,21.0,Data Science,68.0,Ludhiana
+109,Rahul Kumar,22.0,Python,75.0,Amritsar
+110,Simran Kaur,23.0,BCA,82.0,Patiala
+10,Rohan Das,19.0,BCA,72.0,Patiala
+112,Arjun Patel,25.0,Data Science,96.0,Chandigarh
+113,Karan Singh,18.0,Python,57.0,Ludhiana
+114,Isha Mehta,19.0,BCA,64.0,Amritsar
+115,Rohan Das,20.0,BBA,71.0,Patiala
+25,Rohan Das,18.0,Python,85.0,Patiala
+117,Vikram Yadav,22.0,Python,85.0,Chandigarh
+118,Meera Joshi,23.0,BCA,92.0,Ludhiana
+119,Harpreet Singh,24.0,BBA,99.0,Amritsar
+50,Simran Kaur,19.0,BCA,76.0,Patiala
